@@ -5,7 +5,6 @@ The following are ones that does not for now. Please file an issue if you encoun
 
 ```
 42. Dr. Mario (graphics glitches)
-48. Jackal (no graphics)
 70. Uncharted Waters (graphics glitches)
 89. Solstice (no graphics)
 98. Dragon Warrior III (no graphics, 512KB)
