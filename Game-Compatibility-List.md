@@ -4,7 +4,6 @@ As of NESTang 0.4, most games (95%) I tried work without glitches.
 The following are ones that does not for now. Please file an issue if you encounter a problematic one that is not listed here.
 
 ```
-42. Dr. Mario (graphics glitches)
 70. Uncharted Waters (graphics glitches)
 89. Solstice (no graphics)
 98. Dragon Warrior III (no graphics, 512KB)
