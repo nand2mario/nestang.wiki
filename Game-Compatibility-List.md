@@ -59,15 +59,53 @@ These games are verified to work on NESTang 0.4
 58. Monster Party
 59. Xexyz
 60. Clash at Demonhead
-Pac-Man
+61. Kid Icarus
+62. Donkey Kong Classics
+63. Kung-Fu
+64. Balloon Fight
+65. Rad Racer
+66. Maniac Mansion
+67. Pirates!
+68. Ultima IV: Quest of the Avatar
+69. Shadowgate
+71. North and South
+72. Castlevania II: Simon's Quest
+73. Metal Gear
+74. Battletoads
+75. Super Dodge Ball
+76. Kickle Cubicle
+77. Adventures of Lolo 2
+78. Tecmo NBA Basketball
+79. Solomon's Key
+80. Pro Wrestling
+81. Adventure Island 2
+82. Zoda's Revenge: Star Tropics II
+83. Zanac
+84. The Battle of Olympus
+85. Dragon Spirit: The New Legend
+86. Cobra Triangle
+87. Strider
+88. Stinger
+90. Wizards and Warriors
+91. Shatter Hand
+92. Whomp 'Em
+93. Darkwing Duck
+94. Power Blade
+95. Kick Master
+96. Bucky O'Hare
+97. Ufouria: The Saga
+99. Shadow of the Ninja
+100. Rockin' Kats
 ```
 
-The following does not work properly for 0.4
+The following currently does not work properly (for NESTang 0.4)
 ```
 42. Dr. Mario (graphics glitches)
-48. Jackal
+48. Jackal (no graphics)
+70. Uncharted Waters (graphics glitches)
+89. Solstice (no graphics)
+98. Dragon Warrior III (no graphics, 512KB)
 ```
 
-
-The number before game name comes from [TOP 100 NES GAMES FOR COLLECTORS](https://www.shawnschaller.com/2018/10/top-100-nes-games-for-collectors-and.html
+The numbers before game names come from [TOP 100 NES GAMES FOR COLLECTORS](https://www.shawnschaller.com/2018/10/top-100-nes-games-for-collectors-and.html
 )
