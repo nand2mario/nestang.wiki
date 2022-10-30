@@ -1,5 +1,6 @@
 
-These games are verified to work on NESTang 0.4
+The following games are verified to work on NESTang 0.4. The numbers before game names come from [TOP 100 NES GAMES FOR COLLECTORS](https://www.shawnschaller.com/2018/10/top-100-nes-games-for-collectors-and.html)
+
 ```
 1. Super Mario Bros 3
 2. The Legend of Zelda
@@ -107,5 +108,3 @@ The following currently does not work properly (for NESTang 0.4)
 98. Dragon Warrior III (no graphics, 512KB)
 ```
 
-The numbers before game names come from [TOP 100 NES GAMES FOR COLLECTORS](https://www.shawnschaller.com/2018/10/top-100-nes-games-for-collectors-and.html
-)
