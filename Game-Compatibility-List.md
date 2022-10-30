@@ -1,5 +1,5 @@
 
-As of NESTang 0.4, most games (95%) I tried works without glitches. 
+As of NESTang 0.4, most games (95%) I tried work without glitches. 
 
 The following are ones that does not for now. Please file an issue if you encounter a problematic one that is not listed here.
 
