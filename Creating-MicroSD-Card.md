@@ -44,6 +44,8 @@ user@machine [tools]$
 Write the .img file to a microSD card with Etcher (or other suitable program).
 
 #### NOTES:
+* Please note that the provided commands assume a *nix system and may require adjustments when used on a Windows system. Windows uses different slashes for file paths and includes drive letters, so users should be cautious and modify the commands accordingly when running them on Windows.
 * The ROMs are written in the order they are passed to the script and are not automatically sorted alphabetically.  They will be displayed in that order in the menu.
 * To ensure the proper execution of nes2img.py, it is necessary to run the command from within the tools directory, as it relies on other Python libraries imported from that specific location.
 * Please be aware that Etcher might display a warning message indicating that the IMG file is not bootable. This behavior is expected since the microSD card image is intended solely for storing ROMs and does not serve as a bootable system.
+* To simplify the execution of nes2img.py, you can make the script executable using the following chmod command: `chmod +x nes2img.py`.  By running this command, you will no longer need to type "python3" before executing nes2img.py. Instead, you can directly run the script by typing `./nes2img.py`.
