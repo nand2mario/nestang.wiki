@@ -30,15 +30,15 @@ user@machine [tools]$
 ```
 * adding an entire directory
 ```
-user@machine [tools]$ python3 nes2img.py -o /tmp/directory.img $(find /tmp/roms -type f)
-/tmp/roms/homebrew_1.nes
-/tmp/roms/homebrew_4.nes
-/tmp/roms/homebrew_2.nes
-/tmp/roms/homebrew_3.nes
-/tmp/roms/homebrew_5.nes
+user@machine [tools]$ find /tmp/roms -type f -print0 | sort -z | xargs -0 python3 nes2img.py -o /tmp/directory.img
+/tmp/roms/homebrew 1.nes
+/tmp/roms/homebrew 2.nes
+/tmp/roms/homebrew 3.nes
+/tmp/roms/homebrew 4.nes
+/tmp/roms/homebrew 5.nes
 Number of menu pages: 1
 Done.
-user@machine [tools]$ 
+user@machine [tools]$
 ```
 
 Write the .img file to a microSD card with Etcher (or other suitable program).
