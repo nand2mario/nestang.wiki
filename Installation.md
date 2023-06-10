@@ -65,5 +65,8 @@ user@machine:/tmp/nestang #
 
 The firmware has been successfully installed on your Tang Nano 20k, connect an HDMI cable to the device. This should result in a color bar being displayed on the screen.
 
+![nestang_color_bars](https://github.com/nand2mario/nestang/assets/2706566/416b53a4-be7f-4bd6-a77a-4a666e49b676)
+
+
 Proceed to utilize the nes2img.py utility to program games onto a microSD card.
 
