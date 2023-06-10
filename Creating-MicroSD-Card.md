@@ -50,3 +50,4 @@ Write the .img file to a microSD card with Etcher (or other suitable program).
 * Please be aware that Etcher might display a warning message indicating that the IMG file is not bootable. This behavior is expected since the microSD card image is intended solely for storing ROMs and does not serve as a bootable system.
 * To simplify the execution of nes2img.py, you can make the script executable using the following chmod command: `chmod +x nes2img.py`.  By running this command, you will no longer need to type "python3" before executing nes2img.py. Instead, you can directly run the script by typing `./nes2img.py`.
 * The menu will show the file name without the ".nes" extension. However, please note that the menu can only display the first 29 characters of the file name.  Filenames can also contain spaces.
+* The menu is presented in multiple pages, each consisting of 20 entries.
