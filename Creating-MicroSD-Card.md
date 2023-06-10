@@ -4,7 +4,7 @@
 * Nintendo Entertain System Compatible ROMS
 * Etcher (or another image writing program)
 
-### Using the nes2img.py Utility
+### Using the nes2img.py Utility on *nix system
 1. Download the nestang repository from [Nestang](https://github.com/nand2mario/nestang.git), and extract the zip file to a computer that has Python3 installed or clone the repository with git.
 2. Legally obtain NES ROMs and save them on the computer where Python3 is installed.
 3. Utilize the nes2img.py script to generate an IMG file suitable for writing to a microSD card using Etcher.
