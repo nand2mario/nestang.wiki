@@ -1,5 +1,5 @@
 ## Tang Nano 20K
-### Hardware wiring
+### Setting up the Hardware
 
 If the "Sipeed Tang Nano 20K FPGA Development Board RISCV Linux Retro Game Player" was purchased this is a short page to show how to properly breadboard the Tang Nano 20k with the Sipeed ps2 controller adapters that are included.
 
