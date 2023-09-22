@@ -1,3 +1,5 @@
+## WITH THE ADDITION OF FAT32 THIS PAGE IS OBSOLETE FOR VERSIONS AFTER NESTANG 0.6
+
 ### Prerequisites
 * Python3 installed
 * Python Pillow installed
