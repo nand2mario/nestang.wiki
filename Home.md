@@ -5,3 +5,4 @@ We record work/do-no-work experiences with the wiki. This is set to editable by 
 * [Connecting the Sipeed PS2 Adapters](Connecting-the-Sipeed-PS2-Adapters)
 * [Game compatibility list](Game-Compatibility-List)
 * [Controller compatibility list](Controller-Compatibility-List)
+* [Discord Server](Discord-Server)
