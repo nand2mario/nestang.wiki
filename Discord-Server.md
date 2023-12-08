@@ -1,0 +1,1 @@
+Join our [NESTang Discord Server](https://discord.gg/w5WeQjbH)
