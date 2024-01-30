@@ -15,7 +15,7 @@ The numbers before game names come from [TOP 100 NES GAMES FOR COLLECTORS](https
 - So far games compiled with NESFab don't work, possibly due to unofficial opcodes
 - Games from NESMaker don't work
 - Mega Man 1
-- Super Mario 2 (USA)
-- Mickey Mania 7 (Bootleg) maybe mapper incompatibility?
-- Celeste Mario (Hack) due to MMC5 not implemented correctly
+- Super Mario 2 (USA) - Maybe mapper incompatibility/unimplemented?
+- Mickey Mania 7 (Bootleg) - Maybe mapper incompatibility/unimplemented?
+- Celeste Mario (Hack) - Due to MMC5 not implemented correctly
 
