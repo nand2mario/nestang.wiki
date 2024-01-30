@@ -14,8 +14,7 @@ This setup was tested using an [8BitDo N30 2.4g wireless gamepad for original NE
 
 ### Wiring diagram
 
-<img src="images/NESGamepad_wiring.png" width=400>
-
+![Tang_Nano_20K_Controller_Connections](https://github.com/nand2mario/nestang/assets/2706566/7c80fe66-3dae-417a-8a12-89d9582178dd)
 
 ## Level-Shifter
 
@@ -30,10 +29,10 @@ In some cases, although not tested, probably cases such as original NES/Famicom 
 
 ### Wiring diagram
 
-<img src="images/NESGamepad_wiring_levelShifter.png" width=400>
+![Tang_Nano_20K_Controller_Connections](https://github.com/nand2mario/nestang/assets/2706566/7c80fe66-3dae-417a-8a12-89d9582178dd)
 
 ## NES to FamiCom
 
 There's a way to convert 2 NES joysticks to FamiCom input connector:
 
-<img src="images/NESGamepad_NES2FamiCom.jpg" width=400>
+![Tang_Nano_20K_Controller_Connections](https://github.com/nand2mario/nestang/assets/2706566/7c80fe66-3dae-417a-8a12-89d9582178dd)
