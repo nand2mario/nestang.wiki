@@ -16,4 +16,6 @@ The numbers before game names come from [TOP 100 NES GAMES FOR COLLECTORS](https
 - Games from NESMaker don't work
 - Mega Man 1
 - Super Mario 2 (USA)
+- Mickey Mania 7 (Bootleg)
+- Celeste Mario (Hack)
 
