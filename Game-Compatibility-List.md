@@ -17,5 +17,5 @@ The numbers before game names come from [TOP 100 NES GAMES FOR COLLECTORS](https
 - Mega Man 1
 - Super Mario 2 (USA)
 - Mickey Mania 7 (Bootleg)
-- Celeste Mario (Hack)
+- Celeste Mario (Hack) due to MMC5 not implemented correctly
 
